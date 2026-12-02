@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "工业气体招投标商机查询"
+display_name_en: "Industrial Gas Tender Opportunity Search"
+short_description: "工业气体招中标首页快查，核验品种纯度、供气配送、容器资质与价格口径"
+description: "查询工业气体采购、供应及相关服务的招中标线索，覆盖氧气、氮气、氩气、氦气、氢气、二氧化碳、乙炔、特种及混合气体。默认全国近30天第1页，按需核验介质纯度、供气形式、数量频次、储运配送、瓶罐权属、安全资质及价格口径；分开医疗气体、燃料气、设备工程和检测服务。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $industrial-gas-procurement-radar 查询工业气体招投标商机，默认全国近30天第1页，按品种与供气方式筛选，按需核验纯度用量、配送容器、资质和价格口径。"
+examples_zh:
+- "查询江苏近30天工业气体招投标商机，先展示第1页，按氧氮氩、二氧化碳、氢气、特种气体和供气形式分类。"
+- "核验我提供的工业气体采购公告，整理介质纯度、预估用量、瓶装或液态槽车供应、配送周期、容器权属、资质及价格口径。"
+- "分析工业气体招中标情况，未指定时间时默认近6个月，区分气体品种、供应方式、采购阶段和金额口径，说明样本覆盖与未核验项。"
+examples_en:
+- "Find industrial gas tender opportunities in Jiangsu from the past 30 days, starting with page one and grouping oxygen, nitrogen and argon, carbon dioxide, hydrogen, specialty gases and stated supply modes."
+- "Check my industrial gas procurement notice for stated gas and purity, estimated consumption, cylinder or cryogenic tanker supply, delivery schedule, container ownership, qualifications and price basis."
+- "Analyze industrial gas tenders and awards, defaulting to the past six calendar months when unspecified, separating gas types, supply modes, procurement stages and amount bases while disclosing sample coverage and unverified items."
+interface:
+  display_name: "工业气体招投标商机查询"
+  short_description: "工业气体招中标首页快查，核验品种纯度、供气配送、容器资质与价格口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $industrial-gas-procurement-radar 查询工业气体招投标商机，默认全国近30天第1页，按品种与供气方式筛选，按需核验纯度用量、配送容器、资质和价格口径。"
